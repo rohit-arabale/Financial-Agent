@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Local data
+local_db.json
+
+# OS
+.DS_Store
+Thumbs.db
